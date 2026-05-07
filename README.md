@@ -6,10 +6,12 @@ int HCSR04echoPin = 11;
 
 boolean TCRT5000_valL;
 boolean TCRT5000_valR;
+boolean flag_TCRT5000_L;
 
 long duration, cm;
 long speed;
 unsigned long lastHCSR04Time = 0;
+unsigned longflag_TCRT5000_L_triggertime;
 
 void setup() {
   Serial.begin(9600);
@@ -35,8 +37,6 @@ void loop(){
     delay(800);
     left(140);
     delay(300);
-
-
   }
   else{
     if (digitalRead(TCRT5000PinL) == 0 && !flag_TCRT5000_L){
