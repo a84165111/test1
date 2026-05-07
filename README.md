@@ -1,5 +1,4 @@
 # test1
-
 int TCRT5000PinL = A0;
 int TCRT5000PinR = A4;
 int HCSR04trigPin = 12;
